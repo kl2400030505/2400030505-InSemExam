@@ -1,0 +1,48 @@
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git init
+Reinitialized existing Git repository in C:/Users/b. venkata kishore/OneDrive/Desktop/2400030272-insemexam/.git/
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git add .
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git commit -m "Initial commit with project files"
+>> 
+[master (root-commit) a3bb52a] Initial commit with project files
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 semin.html
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git branch feature-login
+>> 
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git checkout feature-login
+>> 
+Switched to branch 'feature-login'
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git add app.js
+>> git commit -m "Added login functionality in app.js"
+>>
+fatal: pathspec 'app.js' did not match any files
+On branch feature-login
+nothing to commit, working tree clean
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git checkout main
+>>
+error: pathspec 'main' did not match any file(s) known to git
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git add style.css
+>> git commit -m "Updated styles in style.css"
+>>
+fatal: pathspec 'style.css' did not match any files
+On branch feature-login
+nothing to commit, working tree clean                                 git merge feature-login
+>> C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam>
+Already up to date.
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git add .
+>> git commit -m "Resolved merge conflicts between main and feature-login"
+>> 
+On branch feature-login
+nothing to commit, working tree clean
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git diff
+>> 
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git reset 
+fatal: ambiguous argument 'HEAD~1': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git checkout 
+error: pathspec 'style.css' did not match any file(s) known to git
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git tag v1.0
+>>
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git checkout
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> git reset
+PS C:\Users\b. venkata kishore\OneDrive\Desktop\2400030272-insemexam> 
